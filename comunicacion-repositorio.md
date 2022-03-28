@@ -22,9 +22,9 @@ Una comunicación clara, coherente y adecuada, que refleje fielmente el espírit
 <br/>**DESCRIPCIÓN:** 
 <br/>Desde el área de Comunicación podemos definir modelos comunicacionales para las interacciones dentro y fuera de InkuA. 
 <br/>Para ello es preciso realizar acciones permanentes como:
-<br/>Participación en reuniones de equipo, encuentros, charlas, etcétera, promovidas desde las demás áreas.
-Análisis de los medios y modos comunicacionales (internos y externos).
-Reuniones de devolución y asesoría comunicacional con otros agentes de la fundación.
+* Participación en reuniones de equipo, encuentros, charlas, etcétera, promovidas desde las demás áreas.
+* Análisis de los medios y modos comunicacionales (internos y externos).
+* Reuniones de devolución y asesoría comunicacional con otros agentes de la fundación.
 
 
 
