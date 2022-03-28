@@ -10,8 +10,9 @@
 * Mantener contacto fluido con el resto del equipo.
 
 ## Links importantes
-[Canal de chat de InkuA](https://meet.jit.si/ComunicacionInkua)
-[Drive de Comunicacion](https://drive.google.com/drive/folders/1pZpGkybBHZkrDkmj7KZlguWXThDaoJzc?usp=sharing)
+<br/>[Canal de chat de InkuA](https://meet.jit.si/ComunicacionInkua)
+<br/>[Drive de Comunicacion](https://drive.google.com/drive/folders/1pZpGkybBHZkrDkmj7KZlguWXThDaoJzc?usp=sharing)
+<br/>[Canal de Discord de InkuA](https://discord.gg/ZKBG45va)
 
 ## Proyectos
 ### Asesoría comunicacional
