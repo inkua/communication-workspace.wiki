@@ -19,7 +19,7 @@ Una comunicación clara, coherente y adecuada, que refleje fielmente el espírit
 <br/>En Comunicación procuramos trabajar en conjunto con el resto de las áreas de InkuA y con agentes externos para desarrollar propuestas comunicacionales adecuadas tanto dentro como fuera de la fundación.
 <br/>**OBJETIVO:** 
 <br/>Analizar la comunicación externa e interna de InkuA y promover encuentros para asesorar a los distintos agentes.
-<br/>** DESCRIPCIÓN:** 
+<br/>**DESCRIPCIÓN:** 
 <br/>Desde el área de Comunicación podemos definir modelos comunicacionales para las interacciones dentro y fuera de InkuA. 
 <br/>Para ello es preciso realizar acciones permanentes como:
 <br/>Participación en reuniones de equipo, encuentros, charlas, etcétera, promovidas desde las demás áreas.
