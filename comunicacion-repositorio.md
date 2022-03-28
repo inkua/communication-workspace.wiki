@@ -17,6 +17,14 @@
 ### Asesoría comunicacional
 Una comunicación clara, coherente y adecuada, que refleje fielmente el espíritu y los valores de InkuA, es clave para la fundación, ya que cuida su imagen tanto dentro como fuera de ella, acrecentando el valor de su misión.
 <br/>En Comunicación procuramos trabajar en conjunto con el resto de las áreas de InkuA y con agentes externos para desarrollar propuestas comunicacionales adecuadas tanto dentro como fuera de la fundación.
-<br/>**Objetivo:** Analizar la comunicación externa e interna de InkuA y promover encuentros para asesorar a los distintos agentes.
+<br/>**OBJETIVO:** 
+<br/>Analizar la comunicación externa e interna de InkuA y promover encuentros para asesorar a los distintos agentes.
+<br/>** DESCRIPCIÓN:** 
+<br/>Desde el área de Comunicación podemos definir modelos comunicacionales para las interacciones dentro y fuera de InkuA. 
+<br/>Para ello es preciso realizar acciones permanentes como:
+<br/>Participación en reuniones de equipo, encuentros, charlas, etcétera, promovidas desde las demás áreas.
+Análisis de los medios y modos comunicacionales (internos y externos).
+Reuniones de devolución y asesoría comunicacional con otros agentes de la fundación.
+
 
 
