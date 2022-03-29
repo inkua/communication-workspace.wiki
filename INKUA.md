@@ -27,3 +27,15 @@ El manual que se está elaborando busca:
 * Reunir toda la información relacionada al uso de marca.
 * Servir como guía para quienes deben comunicar InkuA hacia adentro de la fundación o hacia afuera de ella.
 
+### Departamento de Prensa
+Dentro del área de Comunicación se creó el departamento de Prensa con los siguientes objetivos:
+
+* Analizar y desarrollar estrategias de prensa para los distintos proyectos de InkuA.
+* Generar contenido para medios, web y blogs.
+* Asesorar y capacitar a comunicadores de InkuA para transmitir el concepto de la fundación hacia afuera.
+
+Los objetivos del departamento de Prensa son variados y se irán ampliando en el transcurso del tiempo.
+
+El rol principal del área (y del departamento en sí) es el análisis y el desarrollo de estrategias de prensa que permitan posicionar los proyectos generados en InkuA ampliando su público.
+<br>Asimismo, desde el departamento de Prensa se buscará trabajar en conjunto con otras áreas de la fundación vinculadas a la comunicación, para promover propuestas de difusión online.
+
