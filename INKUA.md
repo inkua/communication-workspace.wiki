@@ -15,3 +15,15 @@ _Desarrollo para InkuA_:
 ## Material de consulta
 [Bases para una comunicación fluida](https://github.com/inkua/Comunicacion/blob/b80244bb6f2d0f719bcf5158184be4f6543705c3/Bases%20para%20una%20comunicaci%C3%B3n%20fluida.docx)
 <br>[Guía inicial de InkuA](https://github.com/inkua/Comunicacion/blob/b80244bb6f2d0f719bcf5158184be4f6543705c3/Gu%C3%ADa%20inicial%20de%20INKUA.docx)
+
+## Proyectos
+### Comunicación institucional
+Definir los aspectos comunicacionales dentro y fuera de la institución es clave para el adecuado funcionamiento de las prácticas y el desarrollo de los proyectos.
+<br>Un manual que contenga la información necesaria para promover una comunicación fluida y correcta basada en la filosofía y los objetivos de InkuA ayudaría a facilitar la difusión del mensaje de la fundación, acentuar la fluidez de las relaciones entre quienes participan de ella y mejorar los vínculos internos y externos, entre otros aspectos.
+
+El manual que se está elaborando busca:
+* Definir distintos aspectos de la comunicación interna de InkuA: agentes, roles, canales, etc.
+* Desarrollar un estilo comunicacional acorde a los objetivos de InkuA.
+* Reunir toda la información relacionada al uso de marca.
+* Servir como guía para quienes deben comunicar InkuA hacia adentro de la fundación o hacia afuera de ella.
+
