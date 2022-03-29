@@ -14,4 +14,4 @@ _Desarrollo para InkuA_:
 
 ## Material de consulta
 [Bases para una comunicación fluida](https://github.com/inkua/Comunicacion/blob/b80244bb6f2d0f719bcf5158184be4f6543705c3/Bases%20para%20una%20comunicaci%C3%B3n%20fluida.docx)
-[Guía inicial de InkuA](https://github.com/inkua/Comunicacion/blob/b80244bb6f2d0f719bcf5158184be4f6543705c3/Gu%C3%ADa%20inicial%20de%20INKUA.docx)
+<br>[Guía inicial de InkuA](https://github.com/inkua/Comunicacion/blob/b80244bb6f2d0f719bcf5158184be4f6543705c3/Gu%C3%ADa%20inicial%20de%20INKUA.docx)
