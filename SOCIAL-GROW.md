@@ -14,3 +14,6 @@ _Desarrollo para terceros_:
 * Auditoría comunicacional.
 * Creación de contenido para posicionamiento online.
 * Asesoría comunicacional.
+
+## Material de consulta
+[Código comunicacional](https://github.com/inkua/Comunicacion/blob/7c86c283494f040ae9464b82ee54c21982593a62/C%C3%B3digo%20Comunicacional%20Social%20Grow.pptx)
