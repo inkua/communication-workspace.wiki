@@ -1,1 +1,1 @@
-La Wiki de Comunicación es un espacio abierto y en construcción permanente. Tu aporte es bienvenido.
+Esto es solo un pie de página.
