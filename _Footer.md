@@ -1,1 +1,1 @@
-Esto es solo un pie de página.
+Esto es solo un pie de página, pero detrás hay un gran equipo.
