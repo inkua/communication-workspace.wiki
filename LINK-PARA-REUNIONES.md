@@ -1,0 +1,1 @@
+Las reuniones de equipo las realizamos a través de Jitsi, mediante el siguiente link: [Reuniones de Comunicación](https://meet.jit.si/ComunicacionInkua)
